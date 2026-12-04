@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/0016-3sum-closest) |
 | [0048-rotate-image](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/0049-group-anagrams) |
+| [0054-spiral-matrix](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/0118-pascals-triangle) |
 | [0130-surrounded-regions](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/0130-surrounded-regions) |
 | [0152-maximum-product-subarray](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/0152-maximum-product-subarray) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/0054-spiral-matrix) |
 | [0130-surrounded-regions](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/0695-max-area-of-island) |
@@ -265,4 +267,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/0973-k-closest-points-to-origin) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
