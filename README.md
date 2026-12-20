@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1091-shortest-path-in-binary-matrix](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1162-as-far-from-land-as-possible) |
 | [1207-unique-number-of-occurrences](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1207-unique-number-of-occurrences) |
+| [1470-shuffle-the-array](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1470-shuffle-the-array) |
 | [1765-map-of-highest-peak](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1765-map-of-highest-peak) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1929-concatenation-of-array](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1929-concatenation-of-array) |
