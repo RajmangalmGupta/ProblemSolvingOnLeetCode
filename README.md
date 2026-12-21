@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1162-as-far-from-land-as-possible](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1162-as-far-from-land-as-possible) |
 | [1207-unique-number-of-occurrences](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1441-build-an-array-with-stack-operations](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1470-shuffle-the-array) |
 | [1765-map-of-highest-peak](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1765-map-of-highest-peak) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [1441-build-an-array-with-stack-operations](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
 ## Monotonic Stack
 |  |
@@ -283,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/0054-spiral-matrix) |
+| [1441-build-an-array-with-stack-operations](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1929-concatenation-of-array](https://github.com/RajmangalmGupta/ProblemSolvingOnLeetCode/tree/master/1929-concatenation-of-array) |
 ## Counting Sort
 |  |
