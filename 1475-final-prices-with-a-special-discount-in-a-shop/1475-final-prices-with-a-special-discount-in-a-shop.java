@@ -1,18 +1,14 @@
 class Solution {
     public int[] finalPrices(int[] prices) {
         int n=prices.length;
-        int[] sp = new int[n];
+        Stack<Integer> st = new Stack<>();
         for(int i=0;i<n;i++){
-            for(int j=i+1;j<n;j++){
-                if(prices[j] <= prices[i]){
-                    sp[i]=prices[i]-prices[j];
-                    break;
-                }else{
-                    sp[i]=prices[i];
-                }
+            while(!st.isEmpty() && prices[st.peek()]>=prices[i]){
+                prices[st.pop()] -= prices[i];
             }
+            st.push(i);
         }
-        sp[n-1]=prices[n-1];
-        return sp;
+        prices[n-1]=prices[n-1];
+        return prices;
     }
 }
